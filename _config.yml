@@ -1,58 +1,34 @@
-# Basic Information 
 title: Linxiao Cao
 position: Ph.D. Student
 affiliation: HKUST(GZ)
 email: lcao950@connect.hkust-gz.edu.cn
+url: https://luckiligent.github.io
+timezone: Asia/Shanghai
+description: Linxiao Cao is a Ph.D. student at HKUST (Guangzhou) studying non-Euclidean machine learning and multi-task learning.
 
-# Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Linxiao Cao, AI, Machine Learning, Data Science, Researcher
-description: Linxiao Cao's personal webpage, showcasing research and projects on AI, Machine Learning, and Data Science
-canonical: https://luckiligent.github.io/
-
-# Links 
-# If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com.hk/citations?user=bFhDN14AAAAJ&hl=zh-CN
 cv_link: assets/files/Linxiao_Cao_Resume.pdf
 github_link: https://github.com/Luckiligent
-# linkedin: https://www.linkedin.com/
-# twitter: https://twitter.com/
-
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/clx.png
-favicon: ./assets/img/favicon-32x32.png
-# favicon_dark: ./assets/img/favicon-dark.png
-
-# Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
+avatar: /assets/img/clx.webp
+favicon: /assets/img/favicon-32x32.png
 enable_footnote: true
+news_limit: 5
 
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-# auto_dark_mode: true
+sass:
+  style: compressed
 
-# Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-# google_analytics: UA-111540567-4
-
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-# remote_theme: yaoyao-liu/minimal-light
-
-# The following files will be removed from the generated website.
 exclude:
+  # Remove these three exclusions together to restore the gallery.
+  - life.md
+  - assets/img/life/
+  - assets/js/life-gallery.js
   - Gemfile
   - Gemfile.lock
+  - vendor/
   - README.md
-  - README_zh_Hans.md
-  - README_zh_Hant.md
-  - README_de.md
   - LICENSE
-  - minimal-light.gemspec
-  - html_source_file/
   - docs/
+  - html_source_file/
+  - scripts/
+  - assets/files/FERRY_Slides.pptx
+  - assets/files/VarGrad_CVPR_2026_main.pdf

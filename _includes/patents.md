@@ -1,4 +1,4 @@
-## Patents
+## Patents & Software Copyrights
 
 <ul class="achievement-list">
   <li>An Inverse Reinforcement Learning-based Approach to ICU Ventilator and Sedative Management, China Patent, Granted, ZL202310151557.4</li>

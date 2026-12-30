@@ -1,6 +1,8 @@
 ---
 layout: homepage
 title: Publications
+nav_order: 2
+description: Publications by Linxiao Cao on geometric learning, multi-task optimization, retrieval-augmented generation, and federated learning.
 permalink: /publications/
 ---
 {% assign papers = site.data.publications.main | sort: "month" | reverse %}
@@ -8,6 +10,7 @@ permalink: /publications/
 {% assign other_papers = papers | where_exp: "paper", "paper.first_author != true" %}
 
 <div class="publications">
+{% include authorship.html %}
 <h2 id="first-author">First and Co-First Author Papers</h2>
 {% include publications.md papers=first_author_papers %}
 

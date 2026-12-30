@@ -1,29 +1,54 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ site.description }}"><title>{{ page.title | default: site.title }} | {{ site.title }}</title>
-  <link rel="canonical" href="{{ site.canonical }}"><link rel="icon" href="{{ site.favicon | relative_url }}" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign description = page.description | default: site.description | escape %}
+  {% assign canonical = page.url | absolute_url %}
+  {% capture page_title %}{{ page.title | escape }} | {{ site.title | escape }}{% endcapture %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ site.avatar | absolute_url }}">
+  <link rel="icon" href="{{ site.favicon | relative_url }}" type="image/png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  {% if site.font == "Sans Serif" %}<link rel="stylesheet" href="{{ '/assets/css/font_sans_serif.css' | relative_url }}">{% else %}<link rel="stylesheet" href="{{ '/assets/css/font.css' | relative_url }}">{% endif %}
-  <link rel="stylesheet" href="{{ '/assets/css/style-no-dark-mode.css' | relative_url }}?v=badge-alignment-20260925-v3"><link rel="stylesheet" href="{{ '/assets/css/publications-no-dark-mode.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/font.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style-no-dark-mode.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
-<body><div class="site-shell">
+<body>
+<div class="site-shell">
   <aside class="profile-sidebar">
-    {% if site.avatar %}<img src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}" class="profile-avatar">{% endif %}
-    <h1 class="profile-name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
-    <p class="profile-role">{{ site.position }}<br>{{ site.affiliation }}</p>
-    {% if site.email %}<a class="profile-email" href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
+    <img src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}" class="profile-avatar" width="170" height="210">
+    <div class="profile-info">
+      <h1 class="profile-name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+      <p class="profile-role">{{ site.position }}<br><span>{{ site.affiliation }}</span></p>
+      {% if site.email %}<a class="profile-email" href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
+    </div>
     <div class="profile-links" aria-label="Professional links">
-      {% if site.google_scholar %}<a href="{{ site.google_scholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i><span>Scholar</span></a>{% endif %}
-      {% if site.cv_link %}<a href="{{ site.cv_link | relative_url }}" aria-label="Curriculum vitae"><i class="ai ai-cv"></i><span>CV</span></a>{% endif %}
-      {% if site.github_link %}<a href="{{ site.github_link }}" aria-label="GitHub"><i class="fab fa-github"></i><span>GitHub</span></a>{% endif %}
+      {% if site.google_scholar %}<a href="{{ site.google_scholar | escape }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Scholar</span></a>{% endif %}
+      {% if site.cv_link %}<a href="{{ site.cv_link | relative_url }}" aria-label="Curriculum vitae"><i class="ai ai-cv" aria-hidden="true"></i><span>CV</span></a>{% endif %}
+      {% if site.github_link %}<a href="{{ site.github_link }}" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>{% endif %}
     </div>
     <nav class="site-nav" aria-label="Primary navigation">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/achievements/' | relative_url }}">Achievements</a><a href="{{ '/experience-service/' | relative_url }}">Experience &amp; Service</a><a href="{{ '/life/' | relative_url }}">Life</a>
+      {% assign navigation = site.pages | where_exp: 'item', 'item.nav_order' | sort: 'nav_order' %}
+      {% for item in navigation %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.nav_title | default: item.title | escape }}</a>
+      {% endfor %}
     </nav>
   </aside>
-  <main class="page-main">{% unless page.url == '/' %}<h1 class="page-title">{{ page.title }}</h1>{% endunless %}{{ content }}{% if site.enable_footnote %}<footer class="site-footer">© {{ site.title }} · Last updated: November 2026</footer>{% endif %}</main>
-</div>{% if page.url == '/life/' %}<script defer src="{{ '/assets/js/life-gallery.js' | relative_url }}"></script>{% endif %}</body>
+  <main class="page-main">
+    {% unless page.url == '/' %}<h1 class="page-title">{{ page.title | escape }}</h1>{% endunless %}
+    {{ content }}
+    {% if site.enable_footnote %}
+    <footer class="site-footer">© {{ site.title }} · Last updated: {{ site.time | date: "%B %Y" }}</footer>
+    {% endif %}
+  </main>
+</div>
+{% if page.url == '/life/' %}<script defer src="{{ '/assets/js/life-gallery.js' | relative_url }}"></script>{% endif %}
+</body>
 </html>

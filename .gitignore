@@ -4,5 +4,7 @@ Gemfile.lock
 *.gem
 .DS_Store
 .jekyll-cache
+.bundle/
+vendor/bundle/
 .worktrees/
 git-update.sh

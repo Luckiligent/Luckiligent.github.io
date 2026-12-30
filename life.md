@@ -1,6 +1,7 @@
 ---
 layout: homepage
 title: Life
+nav_order: 5
 permalink: /life/
 ---
 
