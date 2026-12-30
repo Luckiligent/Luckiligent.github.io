@@ -1,6 +1,5 @@
-<div class="publications">
 <ol class="bibliography">
-{% for link in site.data.publications.main %}
+{% for link in include.papers %}
   <li>
     <div class="pub-row">
       <div class="abbr">
@@ -27,4 +26,3 @@
   </li>
 {% endfor %}
 </ol>
-</div>
