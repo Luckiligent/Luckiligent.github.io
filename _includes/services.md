@@ -10,6 +10,7 @@
 <h3>Conference Reviewer</h3>
 
 <ul class="service-list">
+  <li>ACL Rolling Review (ARR)</li>
   <li>AAAI 2027</li>
   <li>AAAI 2026, ICML 2026</li>
   <li>ICASSP 2025, ICME 2025</li>

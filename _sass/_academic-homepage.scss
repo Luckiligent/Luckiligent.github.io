@@ -41,7 +41,7 @@ summary { cursor: pointer; }
 
 .profile-name {
   margin: 0;
-  font-size: 1.15rem;
+  font-size: 1.4rem;
   line-height: 1.15;
   color: #1e2b38;
 }
@@ -53,7 +53,7 @@ summary { cursor: pointer; }
 .profile-role {
   margin: 10px 0 15px;
   color: #637180;
-  font-size: 0.92rem;
+  font-size: 1rem;
   line-height: 1.55;
 }
 
@@ -62,7 +62,7 @@ summary { cursor: pointer; }
   color: #245f8e;
   display: inline-block;
   font-family: "Ubuntu Mono", monospace;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
 }
 
 .profile-links {
@@ -73,7 +73,7 @@ summary { cursor: pointer; }
 
 .profile-links a {
   color: #245f8e;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 
 .profile-links i {
@@ -90,7 +90,7 @@ summary { cursor: pointer; }
 .site-nav a {
   padding: 7px 0;
   color: #5d6b78;
-  font-size: 0.9rem;
+  font-size: 1rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -287,7 +287,7 @@ summary { cursor: pointer; }
     padding-top: 10px;
     gap: 0 10px;
   }
-  .site-nav a { letter-spacing: .04em; font-size: .85rem; }
+  .site-nav a { letter-spacing: .04em; font-size: .95rem; }
 }
 
 @media (max-width: 640px) {
@@ -314,5 +314,5 @@ summary { cursor: pointer; }
   .profile-sidebar { column-gap: 10px; }
   .profile-avatar { width: 66px; height: 82px; }
   .profile-email { font-size: .68rem; }
-  .site-nav a { font-size: .76rem; }
+  .site-nav a { font-size: .82rem; }
 }
