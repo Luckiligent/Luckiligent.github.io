@@ -1,5 +1,16 @@
 main:
 
+  - title: "HyperbolicRAG: Enhancing Retrieval-Augmented Generation with Hyperbolic Representations"
+    authors: <strong>Linxiao Cao</strong>, Ruitao Wang, Jindong Li, Zhipeng Zhou, Menglin Yang#.
+    conference_short: TKDE
+    conference: <strong>IEEE Transactions on Knowledge and Data Engineering</strong>, 2026.
+    pdf: /assets/files/HyperbolicRAG.pdf
+    # code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
+    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    # bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
+    # notes: Oral Presentation
+    image: ./assets/img/HyperbolicRAG.png
+
   - title: "From Hyperbolic to Mixed-Curvature Geometric Learning: A Comprehensive Survey"
     authors: Menglin Yang, Zihao Liu, Jiahong Liu, Jindong Li, <strong>Linxiao Cao</strong>, Buze Zhang, Irwin King
     conference_short: Preprint
@@ -42,17 +53,6 @@ main:
     # bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     # notes: Oral Presentation
     image: ./assets/img/VarGrad.png
-    
-  - title: "HyperbolicRAG: Enhancing Retrieval-Augmented Generation with Hyperbolic Representations"
-    authors: <strong>Linxiao Cao</strong>, Ruitao Wang, Jindong Li, Zhipeng Zhou, Menglin Yang#. 
-    conference_short: TKDE
-    conference: <strong>IEEE Transactions on Knowledge and Data Engineering</strong>, 2026.
-    pdf: /assets/files/HyperbolicRAG.pdf
-    # code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    # bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-    # notes: Oral Presentation
-    image: ./assets/img/HyperbolicRAG.png
     
   - title: Federated Reinforcement Learning for Therapeutic Interventions over ICUs with Noisy Labels
     authors: <strong>Linxiao Cao</strong>, Yifei Zhu, Haoquan Zhou, Shilei Tan, Wei Gong#.

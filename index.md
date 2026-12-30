@@ -14,7 +14,7 @@ I'm a Ph.D. student in the Artificial Intelligence Thrust at [The Hong Kong Univ
 - **Multi-Task Learning**
 
 ## News
-- **[Dec 2026]** Happy to share that **[HyperbolicRAG: Enhancing Retrieval-Augmented Generation with Hyperbolic Representations](https://arxiv.org/abs/2511.18808)** was accepted to *IEEE Transactions on Knowledge and Data Engineering (TKDE)* 🎉!
+- **[Dec 2026]** Thrilled to share that **[HyperbolicRAG: Enhancing Retrieval-Augmented Generation with Hyperbolic Representations](https://arxiv.org/abs/2511.18808)** was accepted to *IEEE Transactions on Knowledge and Data Engineering (TKDE)* 🎉!
 - **[Nov 2026]** Happy to share that I joined Ant Group as an intern in Shanghai.
 - **[Nov 2026]** Happy to share our new preprint, **[From Hyperbolic to Mixed-Curvature Geometric Learning: A Comprehensive Survey](/assets/files/hyperbolic_survey.pdf)**, now available.
 - **[Sep 2026]** Excited that our two works, **[APT](https://arxiv.org/abs/2604.08939)** and **[CPI]()**, were accepted to *NeurIPS 2026* 🎉!
