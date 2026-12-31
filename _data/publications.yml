@@ -11,7 +11,6 @@ main:
     conference: <strong>IEEE Transactions on Knowledge and Data Engineering</strong>, 2026.
     paper: /assets/files/HyperbolicRAG.pdf
     featured_order: 1
-    summary: HyperbolicRAG combines semantic similarity with hierarchical relationships to retrieve evidence from knowledge graphs.
     bibtex: /assets/citations/hyperbolicrag.bib
     image: /assets/img/HyperbolicRAG.webp
 
@@ -33,7 +32,6 @@ main:
     conference: <strong>Advances in Neural Information Processing Systems</strong>, 2026.
     paper: https://arxiv.org/abs/2604.08939
     featured_order: 3
-    summary: APT adapts momentum so that task gradients have more influence on updates from advanced optimizers.
     project: https://github.com/zzpustc/APT
     bibtex: /assets/citations/apt.bib
     image: /assets/img/Advanced_Optimizers.webp
@@ -46,7 +44,6 @@ main:
     conference: <strong>Advances in Neural Information Processing Systems</strong>, 2026.
     paper: /assets/files/CPI_NeurIPS2026.pdf
     featured_order: 2
-    summary: CPI uses a short warm-up to estimate local curvature and choose a better starting point for multi-task training.
     bibtex: /assets/citations/cpi.bib
     image: /assets/img/Curvature_Guided_Init.webp
 

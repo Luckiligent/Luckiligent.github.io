@@ -11,7 +11,6 @@
       <div class="title"><a href="{{ paper_url | escape }}">{{ paper.title | escape }}</a></div>
       <div class="author">{{ paper.authors | replace: '†', '<sup>†</sup>' | replace: '#', '<sup>#</sup>' }}</div>
       <div class="periodical"><em>{{ paper.conference }}</em></div>
-      {% if paper.summary %}<div class="summary">{{ paper.summary | escape }}</div>{% endif %}
       <div class="links">
         <a href="{{ paper_url | escape }}" target="_blank" rel="noopener">Paper</a>
         {% if paper.code %}<a href="{{ paper.code }}" target="_blank" rel="noopener">Code</a>{% endif %}

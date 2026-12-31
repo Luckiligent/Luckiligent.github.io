@@ -1,4 +1,6 @@
 body {
+  margin: 0;
+  font: 17px/1.65 Inter, "Segoe UI", sans-serif;
   background: #f8f9fa;
   color: #26313d;
 }
@@ -61,7 +63,6 @@ summary { cursor: pointer; }
   overflow-wrap: anywhere;
   color: #245f8e;
   display: inline-block;
-  font-family: "Ubuntu Mono", monospace;
   font-size: 0.85rem;
 }
 
@@ -220,7 +221,6 @@ summary { cursor: pointer; }
 .pub-info { overflow-wrap: anywhere; }
 .pub-info .title { font-weight: 600; }
 .pub-info .author, .pub-info .periodical { margin-top: 4px; color: #526476; }
-.pub-info .summary { margin-top: 7px; }
 
 .links {
   display: flex;
